@@ -7,6 +7,8 @@
   <img width="15" />
   <img src="https://skillicons.dev/icons?i=ts" height="80" alt="TypeScript" />
   <img width="15" />
+  <img src="https://skillicons.dev/icons?i=ruby" height="80" alt="Ruby" />
+  <img width="15" />
   <img src="https://skillicons.dev/icons?i=sqlite" height="80" alt="SQLite" />
   <img width="15" />
   <img src="https://skillicons.dev/icons?i=sublime" height="80" alt="Sublime Text" />
