@@ -11,8 +11,6 @@
   <img width="15" />
   <img src="https://skillicons.dev/icons?i=sqlite" height="80" alt="SQLite" />
   <img width="15" />
-  <img src="https://skillicons.dev/icons?i=sublime" height="80" alt="Sublime Text" />
-  <img width="15" />
   <img src="https://skillicons.dev/icons?i=vscode" height="80" alt="VS Code" />
 </div>
 
